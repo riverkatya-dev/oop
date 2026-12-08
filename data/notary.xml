@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<notary>
+	<client code="1" name="Иванов И.И." activity="Частное лицо" address="ул. Ленина, 1" phone="+7-900-111-22-33"/>
+	<client code="2" name="ООО &quot;Ромашка&quot;" activity="Юрлицо" address="пр. Мира, 10" phone="+7-495-123-45-67"/>
+	<service code="1" name="Заверение договора" description="Заверение договора купли-продажи"/>
+	<service code="2" name="Выдача доверенности" description="Оформление доверенности на авто"/>
+	<deal code="1" amount="50000.0" commission="1500.0" description="Купля-продажа квартиры" client="1"/>
+	<deal code="2" amount="10000.0" commission="500.0" description="Доверенность на авто" client="2"/>
+</notary>

@@ -1,0 +1,48 @@
+{
+  "clients": [
+    {
+      "code": 1,
+      "name": "Иванов И.И.",
+      "activity": "Частное лицо",
+      "address": "ул. Ленина, 1",
+      "phone": "+7-900-111-22-33"
+    },
+    {
+      "code": 2,
+      "name": "ООО \"Ромашка\"",
+      "activity": "Юрлицо",
+      "address": "пр. Мира, 10",
+      "phone": "+7-495-123-45-67"
+    }
+  ],
+  "services": [
+    {
+      "code": 1,
+      "name": "Заверение договора",
+      "description": "Заверение договора купли-продажи"
+    },
+    {
+      "code": 2,
+      "name": "Выдача доверенности",
+      "description": "Оформление доверенности на авто"
+    }
+  ],
+  "deals": [
+    {
+      "code": 1,
+      "client": 1,
+      "service": null,
+      "amount": 50000.0,
+      "commission": 1500.0,
+      "description": "Купля-продажа квартиры"
+    },
+    {
+      "code": 2,
+      "client": 2,
+      "service": null,
+      "amount": 10000.0,
+      "commission": 500.0,
+      "description": "Доверенность на авто"
+    }
+  ]
+}
