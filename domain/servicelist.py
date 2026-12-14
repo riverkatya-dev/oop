@@ -13,4 +13,4 @@ class serviceList(entityList):
     def newItem(self, name, description=''):
         s = service(self.getNewCode(), name, description)
         super().appendItem(s)
-        return
+        return s

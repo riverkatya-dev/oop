@@ -13,4 +13,4 @@ class client(namedentity):
     def getAddress(self): return self.__address
     def getPhone(self): return self.__phone
     def getInfoStr(self):
-        return f"{self.getName()} ({self.getActivity()}), {self.getAddress()}, тел: {self.getPhone()}
+        return f"{self.getName()} ({self.getActivity()}), {self.getAddress()}, тел: {self.getPhone()}"

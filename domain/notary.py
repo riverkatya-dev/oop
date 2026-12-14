@@ -7,11 +7,12 @@ class notary:
         self.__clientList = clientList()
         self.__serviceList = serviceList()
         self.__dealList = dealList()
+        
     def clear(self):
         self.__dealList.clear()
         self.__clientList.clear()
         self.__serviceList.clear()
-    
+        
     def createClient(self, code, name, activity='', address='', phone=''):
         return self.__clientList.createItem(code, name, activity, address, phone)
     def newClient(self, name, activity='', address='', phone=''):
